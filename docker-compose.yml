@@ -1,0 +1,9 @@
+services:
+  adservice:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/FastAPIProject
+    environment:
+      - PYTHONUNBUFFERED=1
